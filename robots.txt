@@ -33,3 +33,9 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hainescitydumpsters.com/sitemap.xml
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
