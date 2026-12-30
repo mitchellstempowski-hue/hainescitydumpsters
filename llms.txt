@@ -22,3 +22,7 @@ Haines City Dumpsters coordinates delivery, pickup and disposal with independent
 - [Lake Alfred, FL](https://hainescitydumpsters.com/service-areas/lake-alfred.html)
 - [Poinciana, FL](https://hainescitydumpsters.com/service-areas/poinciana.html)
 - [Lakeland, FL](https://hainescitydumpsters.com/service-areas/lakeland.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://hainescitydumpsters.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
